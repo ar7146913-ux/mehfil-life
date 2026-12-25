@@ -1,0 +1,9 @@
+{
+  "version": "1.4",
+  "versionCode": 5,
+  "mandatory": false,
+  "releaseNotes": "Version 1.4: Native Firebase redirect auth for external browser/Chrome sign-in inside APK container.",
+  "sha256": "f3f885653022b709b81f5e673caed745761b34d4d499ad659f35f2a70c94b21f",
+  "fileName": "Mehfil-Life.apk",
+  "updatedAt": 1798198538469
+}

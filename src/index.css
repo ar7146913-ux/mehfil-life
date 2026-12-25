@@ -1,0 +1,308 @@
+@import "tailwindcss";
+
+@keyframes gold-shine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes slow-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float-3d {
+  0%, 100% {
+    transform: translateY(0px) rotateY(-8deg);
+  }
+  50% {
+    transform: translateY(-6px) rotateY(8deg);
+  }
+}
+
+@keyframes neon-glow {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(20, 184, 166, 0.45), 0 0 24px rgba(251, 191, 36, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(251, 191, 36, 0.65), 0 0 36px rgba(20, 184, 166, 0.45);
+  }
+}
+
+.gold-3d-text {
+  background: linear-gradient(120deg, #fef08a 0%, #f59e0b 25%, #ffffff 50%, #eab308 75%, #fde047 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shine 3.2s linear infinite;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.65));
+}
+
+.golden-name-text {
+  background: linear-gradient(90deg, #fef08a 0%, #fbbf24 22%, #fffbeb 48%, #f59e0b 72%, #fde047 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shine 3.6s linear infinite;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.85));
+}
+
+.golden-name-text-light {
+  background: linear-gradient(90deg, #b45309 0%, #d97706 24%, #f59e0b 48%, #b45309 74%, #92400e 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shine 3.6s linear infinite;
+  filter: drop-shadow(0 0.5px 0.5px rgba(180, 83, 9, 0.25));
+}
+
+.animate-frame-spin {
+  animation: slow-spin 6s linear infinite;
+}
+
+.animate-float-3d {
+  animation: float-3d 3.4s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.animate-neon-glow {
+  animation: neon-glow 2.4s ease-in-out infinite;
+}
+
+@keyframes fire-flicker {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(249, 115, 22, 0.85)) brightness(1);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(239, 68, 68, 0.95)) brightness(1.18);
+    transform: scale(1.02);
+  }
+}
+
+@keyframes rainbow-aura {
+  0% {
+    filter: hue-rotate(0deg) drop-shadow(0 0 12px rgba(236, 72, 153, 0.65));
+  }
+  100% {
+    filter: hue-rotate(360deg) drop-shadow(0 0 14px rgba(56, 189, 248, 0.7));
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-140%) rotate(25deg);
+  }
+  100% {
+    transform: translateX(220%) rotate(25deg);
+  }
+}
+
+.animate-fire-flicker {
+  animation: fire-flicker 1.6s ease-in-out infinite;
+}
+
+.animate-rainbow-aura {
+  animation: rainbow-aura 4s linear infinite;
+}
+
+@keyframes frame-flutter-motion {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1, 1);
+  }
+  25% {
+    transform: translateY(-1px) rotate(-0.5deg) scale(1.02, 0.985);
+  }
+  50% {
+    transform: translateY(-2px) rotate(0deg) scale(1.036, 0.97);
+  }
+  75% {
+    transform: translateY(-0.8px) rotate(0.5deg) scale(0.99, 1.015);
+  }
+}
+
+@keyframes frame-wing-blink {
+  0%, 100% {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3)) drop-shadow(0 0 3px var(--frame-glow-color, transparent));
+    opacity: 0.98;
+  }
+  50% {
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.38)) drop-shadow(0 0 8px var(--frame-glow-color, transparent));
+    opacity: 1;
+  }
+}
+
+.animate-frame-flutter {
+  animation: frame-flutter-motion 4.4s ease-in-out infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.animate-frame-wing-pulse {
+  animation: frame-wing-blink 4.4s ease-in-out infinite;
+  will-change: filter, opacity;
+}
+
+.animate-frame-blink {
+  animation: frame-wing-blink 4.4s ease-in-out infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes hapi-eq {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes hapi-pulse-ring {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.78;
+  }
+  70% {
+    transform: scale(1.26);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+}
+
+.hapi-eq-bar-1 {
+  animation: hapi-eq 0.75s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.hapi-eq-bar-2 {
+  animation: hapi-eq 0.55s ease-in-out 0.15s infinite;
+  transform-origin: bottom;
+}
+
+.hapi-eq-bar-3 {
+  animation: hapi-eq 0.9s ease-in-out 0.3s infinite;
+  transform-origin: bottom;
+}
+
+.hapi-speak-ring {
+  animation: hapi-pulse-ring 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+@keyframes slot-coin-fall {
+  0% {
+    transform: translateY(-20vh) rotate(0deg) scale(0.9);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(105vh) rotate(680deg) scale(1.05);
+    opacity: 0;
+  }
+}
+
+@keyframes slot-firework-burst {
+  0% {
+    transform: scale(0.15);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(1.4);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+@keyframes slot-win-pop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  65% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slot-reel-blur {
+  0% {
+    transform: translateY(-18%);
+  }
+  100% {
+    transform: translateY(18%);
+  }
+}
+
+.animate-slot-coin {
+  animation: slot-coin-fall 1.45s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.animate-slot-firework {
+  animation: slot-firework-burst 0.95s ease-out infinite;
+}
+
+.animate-slot-win-pop {
+  animation: slot-win-pop 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards;
+}
+
+.animate-slot-reel-blur {
+  animation: slot-reel-blur 0.06s linear infinite alternate;
+  filter: blur(2.2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-3d-text,
+  .golden-name-text,
+  .golden-name-text-light,
+  .animate-frame-spin,
+  .animate-float-3d,
+  .animate-neon-glow,
+  .animate-fire-flicker,
+  .animate-rainbow-aura,
+  .animate-frame-blink,
+  .animate-shimmer-sweep,
+  .hapi-eq-bar-1,
+  .hapi-eq-bar-2,
+  .hapi-eq-bar-3,
+  .hapi-speak-ring,
+  .animate-slot-coin,
+  .animate-slot-firework,
+  .animate-slot-win-pop,
+  .animate-slot-reel-blur {
+    animation: none !important;
+  }
+}
+
+
